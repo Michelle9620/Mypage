@@ -1,0 +1,153 @@
+header {
+position: fixed;
+top: 0;
+width: 100%;
+height: 70px;
+background-color: #dda2c0;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 20px;
+box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+z-index: 1000;  
+}
+
+header h1 {
+  width: 400px;
+  margin: 0 auto ;
+color: gray;
+text-align: center;
+font-weight: normal;
+ font-family:Georgia, 'Times New Roman', Times, serif;
+  font-style:oblique;
+  font-size: 50px;
+}
+
+p {
+ color: #dda2c0;
+  text-align: center;
+  background-color: gray;
+  padding: 5px;
+  text-transform: uppercase;
+   font-family: 'Times New Roman', Times, serif;
+  font-style:initial;
+}
+
+main p {
+  margin-top: 0;
+}
+.card img {
+  margin: 0 auto;
+  vertical-align: top;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  
+}
+.tipoA {
+  transition: box-shadow 1.0s ease;
+  border-radius: 5px;
+  border-color: black;
+  
+
+}
+.tipoA:hover {
+    box-shadow: 0 5px 12px rgba(175, 24, 122, 0.6);
+  transform:scale(1.05);
+} 
+
+header .espacio {
+  width: 22px;
+
+}
+main {
+  margin-top: 70px;
+}
+
+main .d-flex {
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.banner {
+width: 80%;
+margin: 0 auto;
+  padding: 0px;
+  background-position: center;
+padding: 30px 0;
+  display: flex;
+  align-items:start;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.banner-text h2 {
+  font-size: 2.2rem;
+  font-weight: bold;
+}
+
+.banner-text p {
+  margin: 10px 0;
+  font-size: 1.2rem;
+}
+
+.tipoB {
+  transition: box-shadow 1.5s ease;
+  border-radius: 5px;
+border-color: #dda2c0;;
+}
+.tipoB:hover {
+    transform:scale(1.05);
+} 
+
+.parte-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  background-color: #dda2c0;
+  gap: 20px;
+  padding: 20px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+.info-box {
+  flex: 1;
+  background: rgb(255, 255, 255, 0.1);
+  border: 1px solid ;
+padding: 20px;
+  text-align: center;
+  color: #333;
+border-radius: 5px;}
+
+.info-box i {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.info-box h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.info-box p {
+  font-size: 14px;
+  margin: 0;
+  color: #232222;
+background-color:transparent ;}
+
+
+.contact h2 {
+  text-align: center;
+  font-size: 30px;
+  font-family: 'Times New Roman', Times, serif;
+  font-style:oblique;
+}
+
+
+.info-box:hover {
+  transform:scale(1.05) ; 
+  background-color: #ffebf5;}
